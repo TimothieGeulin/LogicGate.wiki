@@ -2,10 +2,10 @@ LogicGate est un projet open source visant a permettre l'apprentissage des fonct
   
 # Objectifs :  
   
-L'application doit permettre la résolutions de puzzle par l'utilisations de portes logique.  
-Au cours des niveaux le joueur doit être amener a comprendre le principe d’universalité des portes Non-Et et Non-Ou.  
-Le détail des règles et le design des interfaces sont présenter dans le fichier Documents/Cahier des charges/ProjetsPhase1LogicGate.odt.  
+L'application doit permettre la résolution de puzzle grâce à l'utilisation de portes logiques.  
+Au cours des niveaux le joueur doit être amené à comprendre le principe d’universalité des portes Non-Et et Non-Ou.  
+Le détail des règles et le design des interfaces sont présentés dans le fichier Documents/Cahier des charges/ProjetsPhase1LogicGate.odt.  
   
-# Technologie utiliser :  
+# Technologie utilisée :  
   
-Pour permettre le déploiement de l'application sur mobile le choix à était fait d'utiliser la bibliothèque Kivy écrite en python.  
+Pour permettre le déploiement de l'application sur mobile le choix à été fait d'utiliser la bibliothèque Kivy écrite en python.  
