@@ -5,4 +5,4 @@ Sommaire :
 * [Installation](https://github.com/TimothieGeulin/LogicGate/wiki/Installation)
 * Utilisation
 * Amélioration
-* Contact
+* [Contact](https://github.com/TimothieGeulin/LogicGate/wiki/Contact)
