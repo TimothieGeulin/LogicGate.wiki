@@ -1,4 +1,4 @@
-LogicGate a était développer en python. La partie interface graphique et gestion des périphériques s'appuis sur la bibliothèque Kivy.
+LogicGate a été développé en python. La partie interface graphique et gestion des périphériques s’appuie sur la bibliothèque Kivy.
 
 Dépendances :  
 1. Python 2 : [python.org/downloads/](https://www.python.org/downloads/)  
