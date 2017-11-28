@@ -1,6 +1,6 @@
 Voici le wiki du projet LogicGate !
 
-Sommaire :
+# Sommaire :
 * [Présentation](https://github.com/TimothieGeulin/LogicGate/wiki/Pr%C3%A9sentation)
 * [Installation](https://github.com/TimothieGeulin/LogicGate/wiki/Installation)
 * [Utilisation](https://github.com/TimothieGeulin/LogicGate/wiki/Utilisation)
